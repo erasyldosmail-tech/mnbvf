@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body id="body">
+    <div class="flex">
+      <div id="left">
+        <div id="">
+          <div id="mt">
+            <img src="book.png" alt="" id="img" />
+            <h3>Bookshelf</h3>
+          </div>
+          <div id="mtk">
+            <img src="search-interface-symbol.png" alt="" id="img" />
+            <span>Search shelves...</span>
+          </div>
+
+          <h4>LIBRARY</h4>
+          <div id="strok">
+            <div id="">
+              <div id="nt">
+                <div id="mt">
+                  <img src="book.png" alt="" id="img" />
+                  <h4>All Books</h4>
+                </div>
+                <h4>45</h4>
+              </div>
+            </div>
+
+            <div id="">
+              <div id="nt">
+                <div id="mt">
+                  <img src="open-book.png" alid="img" t="" />
+                  <h4>Currently Reading</h4>
+                </div>
+                <h4>5</h4>
+              </div>
+            </div>
+
+            <div id="">
+              <div id="nt">
+                <div id="mt">
+                  <img src="label.png" alt="" id="img" />
+                  <h4>Want to Read</h4>
+                </div>
+                <h4>15</h4>
+              </div>
+            </div>
+
+            <div id="">
+              <div id="nt">
+                <div id="mt">
+                  <img src="check.png" alt="" id="img" />
+                  <h4>Read</h4>
+                </div>
+                <h4>20</h4>
+              </div>
+            </div>
+
+            <div id="">
+              <div id="nt">
+                <div id="mt">
+                  <img src="star.png" alt="" id="img" />
+                  <h4>Favorites</h4>
+                </div>
+                <h4>5</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="reading-goal-container">
+          <h4>READING GOAL</h4>
+
+          <div id="goal-stats">
+            <h3>15 <span class="gray">/ 24 books</span></h3>
+            <span class="year">2026</span>
+          </div>
+
+          <div id="progress-container">
+            <div id="progress-bar"></div>
+          </div>
+
+          <p class="progress-subtext">63% complete · 9 books to go</p>
+        </div>
+      </div>
+
+      <div class="flex-1 p-8 bg-[#f5f3ef] min-h-screen">
+        <!-- TOP BAR -->
+        <div class="flex justify-between items-center mb-8">
+          <div
+            class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm w-80"
+          >
+            <img src="search-interface-symbol.png" class="w-4 h-4 opacity-50" />
+            <span class="text-gray-400 text-sm">Search books...</span>
+          </div>
+
+          <div
+            class="w-10 h-10 rounded-full bg-amber-700 text-white flex items-center justify-center font-medium"
+          >
+            MS
+          </div>
+        </div>
+
+        <!-- HEADER -->
+        <div class="flex justify-between items-center mb-6">
+          <h1 class="text-2xl font-semibold">
+            Currently Reading
+            <span class="text-gray-400 text-base font-normal">5 books</span>
+          </h1>
+
+          <button
+            class="bg-white px-4 py-2 rounded-lg shadow-sm text-sm text-gray-600"
+          >
+            Sort by: Recent
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 h-[500px] grid-rows-2">
+          <div class="bg-white rounded-xl shadow-sm p-4 flex gap-4">
+            <img src="image.png" class="w-40 h-full object-cover rounded" />
+
+            <div class="flex flex-col justify-between w-full">
+              <div>
+                <h3 class="font-medium">Project Hail Mary</h3>
+                <p class="text-sm text-gray-500">Andy Weir</p>
+
+                <span
+                  class="text-xs bg-gray-100 px-2 py-1 rounded mt-2 inline-block"
+                >
+                  Science Fiction
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1">
+                  <span>Progress</span>
+                  <span>65%</span>
+                </div>
+                <div class="w-full h-1 bg-gray-200 rounded">
+                  <div
+                    class="h-1 bg-amber-700 rounded"
+                    style="width: 65%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm p-4 flex gap-4">
+            <img
+              src="image copy.png"
+              class="w-40 h-full object-cover rounded"
+            />
+
+            <div class="flex flex-col justify-between w-full">
+              <div>
+                <h3 class="font-medium">Educated</h3>
+                <p class="text-sm text-gray-500">Tara Westover</p>
+
+                <span
+                  class="text-xs bg-gray-100 px-2 py-1 rounded mt-2 inline-block"
+                >
+                  Memoir
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1">
+                  <span>Progress</span>
+                  <span>30%</span>
+                </div>
+                <div class="w-full h-1 bg-gray-200 rounded">
+                  <div
+                    class="h-1 bg-amber-700 rounded"
+                    style="width: 30%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm p-4 flex gap-4">
+            <img
+              src="image copy 2.png"
+              class="w-40 h-full object-cover rounded"
+            />
+
+            <div class="flex flex-col justify-between w-full">
+              <div>
+                <h3 class="font-medium">The Name of the Wind</h3>
+                <p class="text-sm text-gray-500">Patrick Rothfuss</p>
+
+                <span
+                  class="text-xs bg-gray-100 px-2 py-1 rounded mt-2 inline-block"
+                >
+                  Fantasy
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1">
+                  <span>Progress</span>
+                  <span>82%</span>
+                </div>
+                <div class="w-full h-1 bg-gray-200 rounded">
+                  <div
+                    class="h-1 bg-amber-700 rounded"
+                    style="width: 82%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm p-4 flex gap-4">
+            <img
+              src="image copy 3.png"
+              class="w-40 h-full object-cover rounded"
+            />
+
+            <div class="flex flex-col justify-between w-full">
+              <div>
+                <h3 class="font-medium">The Name of the Wind</h3>
+                <p class="text-sm text-gray-500">Patrick Rothfuss</p>
+
+                <span
+                  class="text-xs bg-gray-100 px-2 py-1 rounded mt-2 inline-block"
+                >
+                  Fantasy
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1">
+                  <span>Progress</span>
+                  <span>15%</span>
+                </div>
+                <div class="w-full h-1 bg-gray-200 rounded">
+                  <div
+                    class="h-1 bg-amber-700 rounded"
+                    style="width: 15%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm p-4 flex gap-4">
+            <img
+              src="image copy 4.png"
+              class="w-40 h-full object-cover rounded"
+            />
+
+            <div class="flex flex-col justify-between w-full">
+              <div>
+                <h3 class="font-medium">The Name of the Wind</h3>
+                <p class="text-sm text-gray-500">Patrick Rothfuss</p>
+
+                <span
+                  class="text-xs bg-gray-100 px-2 py-1 rounded mt-2 inline-block"
+                >
+                  Fantasy
+                </span>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs text-gray-500 mb-1">
+                  <span>Progress</span>
+                  <span>47%</span>
+                </div>
+                <div class="w-full h-1 bg-gray-200 rounded">
+                  <div
+                    class="h-1 bg-amber-700 rounded"
+                    style="width: 47%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const body = document.getElementById("body");
+
+      body.style.margin = "0px";
+
+      const left = document.getElementById("left");
+      left.style.width = "250px";
+      left.style.height = "100vh";
+      left.style.padding = "16px";
+
+      const allnt = left.querySelectorAll("#nt");
+
+      allnt.forEach((nt) => {
+        nt.style.display = "flex";
+        nt.style.alignItems = "center";
+        nt.style.height = "40px";
+        nt.style.justifyContent = "space-between";
+      });
+
+      const allmt = left.querySelectorAll("#mt");
+
+      allmt.forEach((mt) => {
+        mt.style.display = "flex";
+        mt.style.alignItems = "center";
+        mt.style.gap = "10px";
+      });
+
+      const allmtk = left.querySelectorAll("#mtk");
+
+      allmtk.forEach((mtk) => {
+        mtk.style.backgroundColor = "white";
+        mtk.style.display = "flex";
+        mtk.style.alignItems = "center";
+        mtk.style.gap = "10px";
+        mtk.style.padding = "8px";
+        mtk.style.borderRadius = "8px";
+        mtk.style.marginTop = "15px";
+      });
+
+      const allImages = left.querySelectorAll("img");
+
+      allImages.forEach((img) => {
+        img.style.height = "20px";
+        img.style.width = "20px";
+      });
+
+      left.style.backgroundColor = "#ebe7e0";
+
+      const libraryHeader = left.querySelector("h4");
+      libraryHeader.style.color = "#888";
+      libraryHeader.style.fontSize = "12px";
+      libraryHeader.style.marginTop = "30px";
+      libraryHeader.style.marginBottom = "15px";
+
+      allnt.forEach((nt) => {
+        const number = nt.querySelector("h4:last-child");
+        if (number) {
+          number.style.color = "#888";
+          number.style.fontWeight = "normal";
+          number.style.margin = "0";
+        }
+      });
+
+      const allmtH4 = left.querySelectorAll("#mt h4");
+      allmtH4.forEach((h4) => {
+        h4.style.margin = "0";
+        h4.style.fontWeight = "500";
+      });
+
+      const bookshelfHeader = left.querySelector("h3");
+      bookshelfHeader.style.margin = "0";
+
+      const goalContainer = document.getElementById("reading-goal-container");
+
+      goalContainer.style.marginTop = "auto";
+      left.style.display = "flex";
+      left.style.flexDirection = "column";
+
+      const goalH4 = goalContainer.querySelector("h4");
+      goalH4.style.color = "#888";
+      goalH4.style.fontSize = "12px";
+      goalH4.style.margin = "0 0 10px 0";
+
+      const goalStats = document.getElementById("goal-stats");
+      goalStats.style.display = "flex";
+      goalStats.style.justifyContent = "space-between";
+      goalStats.style.alignItems = "baseline";
+
+      const statsH3 = goalStats.querySelector("h3");
+      statsH3.style.margin = "0";
+      statsH3.style.fontSize = "24px";
+
+      const grayText = goalStats.querySelector(".gray");
+      grayText.style.color = "#888";
+      grayText.style.fontSize = "14px";
+      grayText.style.fontWeight = "normal";
+
+      const yearSpan = goalStats.querySelector(".year");
+      yearSpan.style.color = "#888";
+      yearSpan.style.fontSize = "14px";
+
+      const progressContainer = document.getElementById("progress-container");
+      progressContainer.style.width = "100%";
+      progressContainer.style.height = "8px";
+      progressContainer.style.backgroundColor = "#e0e0e0";
+      progressContainer.style.borderRadius = "10px";
+      progressContainer.style.marginTop = "15px";
+      progressContainer.style.overflow = "hidden";
+
+      const progressBar = document.getElementById("progress-bar");
+      progressBar.style.height = "100%";
+      progressBar.style.backgroundColor = "#a86e3d";
+      progressBar.style.borderRadius = "10px";
+      progressBar.style.width = "63%";
+
+      const subtext = goalContainer.querySelector(".progress-subtext");
+      subtext.style.color = "#888";
+      subtext.style.fontSize = "12px";
+      subtext.style.margin = "8px 0 0 0";
+    </script>
+  </body>
+</html>
